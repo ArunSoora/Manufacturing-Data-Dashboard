@@ -33,3 +33,7 @@ No private, proprietary, or personally identifiable data is included in this rep
 ## Sample data & SQL (try it yourself)
 - [`data/vial_filling_rejects_downtime.csv`](data/vial_filling_rejects_downtime.csv) — **SAMPLE / SYNTHETIC data only** (every row is labeled `SAMPLE_SYNTHETIC`). No private, company, or patient data is included; the full dataset behind the results above is not published.
 - [`sql/queries.sql`](sql/queries.sql) — example SQL queries for vial filling rejects and downtime analysis.
+
+## Power BI visualization
+
+Dashboard design, KPI cards, charts, DAX measure examples, and a screenshot placeholder (sample data only): [powerbi/README.md](powerbi/README.md)
