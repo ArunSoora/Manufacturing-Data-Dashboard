@@ -24,3 +24,16 @@ A manufacturing analytics dashboard that tracks production output, quality, down
 
 ## Data & privacy
 No private, proprietary, or personally identifiable data is included in this repository. Only project descriptions and methods are shared.
+
+## Quantified results (resume)
+- **3,669 total rejects** identified across the analyzed production period.
+- **1,554 downtime minutes** quantified and attributed by machine and reason.
+- **Stopper machine = top downtime contributor** — Pareto analysis pointed maintenance and process-improvement effort at the stopper first.
+
+## Sample data & SQL (try it yourself)
+- [`data/sample_synthetic_data.csv`](data/sample_synthetic_data.csv) — **SAMPLE / SYNTHETIC data only** (every row is labeled `SAMPLE_SYNTHETIC`). No private, company, or patient data is included; the full dataset behind the results above is not published.
+- [`sql/queries.sql`](sql/queries.sql) — KPI, reject-Pareto, downtime-by-machine/reason, line/shift reject-rate, and daily-trend queries that reproduce the analysis approach on the sample file.
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/arun-kumar-soora
+- GitHub: https://github.com/ArunSoora
