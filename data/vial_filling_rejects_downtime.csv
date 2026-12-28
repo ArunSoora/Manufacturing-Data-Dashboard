@@ -1,0 +1,21 @@
+data_origin,vial_batch_record_id,filling_date,shift,filling_line,filling_machine,vial_product_sku,vials_filled,vials_rejected,vial_reject_reason,filling_downtime_minutes,downtime_reason,operator_count
+SAMPLE_SYNTHETIC,SYN-VIAL-001,2025-01-06,Day,Filling-Line-A,Vial-Stopper-01,VIAL-SKU-1001,1240,38,Label misalignment,96,Stopper jam,8
+SAMPLE_SYNTHETIC,SYN-VIAL-002,2025-01-06,Night,Filling-Line-A,Vial-Stopper-01,VIAL-SKU-1001,1185,44,Cap defect,121,Stopper jam,7
+SAMPLE_SYNTHETIC,SYN-VIAL-003,2025-01-07,Day,Filling-Line-B,Vial-Filler-02,VIAL-SKU-1002,1320,21,Fill volume,34,Changeover,9
+SAMPLE_SYNTHETIC,SYN-VIAL-004,2025-01-07,Night,Filling-Line-B,Vial-Filler-02,VIAL-SKU-1002,1275,29,Seal failure,58,Sensor fault,8
+SAMPLE_SYNTHETIC,SYN-VIAL-005,2025-01-08,Day,Filling-Line-A,Vial-Stopper-01,VIAL-SKU-1003,1090,52,Label misalignment,143,Stopper jam,8
+SAMPLE_SYNTHETIC,SYN-VIAL-006,2025-01-08,Night,Filling-Line-C,Vial-Packer-03,VIAL-SKU-1004,1410,18,Carton damage,22,Material shortage,10
+SAMPLE_SYNTHETIC,SYN-VIAL-007,2025-01-09,Day,Filling-Line-C,Vial-Packer-03,VIAL-SKU-1004,1388,24,Carton damage,41,Conveyor stop,10
+SAMPLE_SYNTHETIC,SYN-VIAL-008,2025-01-09,Night,Filling-Line-A,Vial-Stopper-01,VIAL-SKU-1001,1152,47,Cap defect,132,Stopper jam,7
+SAMPLE_SYNTHETIC,SYN-VIAL-009,2025-01-10,Day,Filling-Line-B,Vial-Filler-02,VIAL-SKU-1005,1296,19,Fill volume,27,Changeover,9
+SAMPLE_SYNTHETIC,SYN-VIAL-010,2025-01-10,Night,Filling-Line-B,Vial-Filler-02,VIAL-SKU-1005,1218,33,Seal failure,66,Sensor fault,8
+SAMPLE_SYNTHETIC,SYN-VIAL-011,2025-01-11,Day,Filling-Line-A,Vial-Stopper-01,VIAL-SKU-1003,1074,55,Label misalignment,151,Stopper jam,8
+SAMPLE_SYNTHETIC,SYN-VIAL-012,2025-01-11,Night,Filling-Line-C,Vial-Packer-03,VIAL-SKU-1006,1445,16,Carton damage,19,Material shortage,10
+SAMPLE_SYNTHETIC,SYN-VIAL-013,2025-01-12,Day,Filling-Line-B,Vial-Filler-02,VIAL-SKU-1002,1333,22,Fill volume,31,Changeover,9
+SAMPLE_SYNTHETIC,SYN-VIAL-014,2025-01-12,Night,Filling-Line-A,Vial-Stopper-01,VIAL-SKU-1001,1198,41,Cap defect,118,Stopper jam,7
+SAMPLE_SYNTHETIC,SYN-VIAL-015,2025-01-13,Day,Filling-Line-C,Vial-Packer-03,VIAL-SKU-1004,1392,20,Carton damage,25,Conveyor stop,10
+SAMPLE_SYNTHETIC,SYN-VIAL-016,2025-01-13,Night,Filling-Line-B,Vial-Filler-02,VIAL-SKU-1005,1247,28,Seal failure,52,Sensor fault,8
+SAMPLE_SYNTHETIC,SYN-VIAL-017,2025-01-14,Day,Filling-Line-A,Vial-Stopper-01,VIAL-SKU-1003,1115,49,Label misalignment,139,Stopper jam,8
+SAMPLE_SYNTHETIC,SYN-VIAL-018,2025-01-14,Night,Filling-Line-C,Vial-Packer-03,VIAL-SKU-1006,1428,17,Carton damage,21,Material shortage,10
+SAMPLE_SYNTHETIC,SYN-VIAL-019,2025-01-15,Day,Filling-Line-B,Vial-Filler-02,VIAL-SKU-1002,1311,23,Fill volume,29,Changeover,9
+SAMPLE_SYNTHETIC,SYN-VIAL-020,2025-01-15,Night,Filling-Line-A,Vial-Stopper-01,VIAL-SKU-1001,1166,45,Cap defect,126,Stopper jam,7
