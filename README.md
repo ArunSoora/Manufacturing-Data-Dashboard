@@ -37,3 +37,9 @@ No private, proprietary, or personally identifiable data is included in this rep
 ## Power BI visualization
 
 Dashboard design, KPI cards, charts, DAX measure examples, and a screenshot placeholder (sample data only): [powerbi/README.md](powerbi/README.md)
+
+## Dashboard Preview (Sample Data)
+
+![Manufacturing rejects and downtime dashboard - sample data](powerbi/screenshots/manufacturing-dashboard.svg)
+
+*Power BI-style dashboard built from the sample data in `data/vial_filling_rejects_downtime.csv` (20 sample batches): 25,283 vials filled, 641 rejects (2.53% reject rate), and 1,451 minutes of downtime. Illustrative sample data only - not production data.*
