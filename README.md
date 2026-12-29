@@ -6,3 +6,4 @@
 - How: Import sample_manufacturing_data.csv into Power BI, add DAX measures from dax_measures.txt, build bar/Pareto/line/shift visuals as in dashboard_preview.png.
 - Result (sample): 1,530,648 vials, 7,743 rejects, 2,853 downtime minutes over 30 sample days.
 dashboard_preview.png is a design preview of the exact visuals/measures, labeled sample data.
+![Dashboard design preview (sample data)](dashboard_preview.png)
