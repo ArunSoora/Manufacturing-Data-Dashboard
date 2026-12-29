@@ -1,0 +1,5 @@
+Total Vials Filled = SUM(sample_manufacturing_data[vials_filled])
+Total Rejects = SUM(sample_manufacturing_data[rejects])
+Reject Rate % = DIVIDE([Total Rejects],[Total Vials Filled])*100
+Total Downtime Min = SUM(sample_manufacturing_data[downtime_min])
+Avg Downtime Per Day = AVERAGE(sample_manufacturing_data[downtime_min])
